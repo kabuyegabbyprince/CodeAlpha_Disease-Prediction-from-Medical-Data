@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction - Professional ML App</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🩺 Disease Risk Predictor</h1>
+        <p>Predict heart disease, diabetes, breast cancer using advanced ML (SVM, Logistic Regression, Random Forest)</p>
+    </header>
+    
+    <nav>
+        <button onclick="showTab('heart')">Heart Disease</button>
+        <button onclick="showTab('diabetes')">Diabetes</button>
+        <button onclick="showTab('breast')">Breast Cancer</button>
+    </nav>
+    
+    <main>
+        <div id="heart-form" class="tab active">
+            <h2>Heart Disease Prediction</h2>
+            <form id="heart-inputs">
+                <!-- Features dynamically loaded by JS -->
+            </form>
+            <button onclick="predict('heart')">Predict Risk</button>
+            <div id="heart-result"></div>
+            <canvas id="heart-chart"></canvas>
+        </div>
+        
+        <div id="diabetes-form" class="tab">
+            <h2>Diabetes Risk</h2>
+            <form id="diabetes-inputs"></form>
+            <button onclick="predict('diabetes')">Predict Risk</button>
+            <div id="diabetes-result"></div>
+            <canvas id="diabetes-chart"></canvas>
+        </div>
+        
+        <div id="breast-form" class="tab">
+            <h2>Breast Cancer Risk</h2>
+            <form id="breast-inputs"></form>
+            <button onclick="predict('breast')">Predict Risk</button>
+            <div id="breast-result"></div>
+            <canvas id="breast-chart"></canvas>
+        </div>
+    </main>
+    
+<script src="/static/js/user_friendly_forms.js"></script>
+<script src="/static/js/script.js"></script>
+
+</body>
+</html>
+
